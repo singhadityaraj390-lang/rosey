@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Rose Day</title>
+    <style>
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            background-color: #ffe6f0;
+            font-family: Arial, sans-serif;
+            text-align: center;
+            color: #c2185b;
+        }
+        h1 {
+            font-size: 3em;
+        }
+        #video-note {
+            margin-top: 20px;
+        }
+        video {
+            width: 80%;
+            max-width: 600px;
+            border: 2px solid #c2185b;
+            border-radius: 10px;
+        }
+    </style>
+</head>
+<body>
+    <a href="#content">
+        <h1>Happy Rose Day, Baby!</h1>
+    </a>
+    <div id="content" style="display: none;">
+        <div id="video-note">
+            <video controls>
+                <source src=https://drive.google.com/file/d/1AclfcTjgJPawePYXSrEKIRGKiiv81c1Z/view?usp=sharing type="video/mp4">
+                Your browser does not support the video tag.
+            </video>
+        </div>
+    </div>
+
+    <script>
+        // When the user clicks the link, show the video content
+        document.querySelector('a').addEventListener('click', function(e) {
+            e.preventDefault();
+            document.querySelector('h1').style.display = 'none';
+            document.getElementById('content').style.display = 'block';
+        });
+    </script>
+</body>
+</html>
